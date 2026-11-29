@@ -284,6 +284,16 @@ a.tl:hover{border-color:var(--accent)}
 .wherekey{font-size:13px;color:var(--sub);margin:6px 0}.wk{display:inline-block;padding:1px 8px;border-radius:999px;font-weight:700;font-size:12.5px;margin-right:2px}
 .wk-pc{background:var(--pc);color:var(--pcink)}.wk-bd{border:1.5px solid var(--brd);color:var(--brd)}.wk-mon{border:1.5px solid var(--mon);color:var(--mon)}
 details.nano{margin:8px 0;border:1px solid var(--line);border-radius:8px;padding:4px 10px;background:var(--card)}details.nano summary{cursor:pointer;font-weight:600}
+
+.code.src.before,.code.src.before.at-board,.code.src.before.at-pc{background:var(--badbg);border:1.5px solid var(--bad);border-left:7px solid var(--bad)}
+.code.src.after,.code.src.after.at-board,.code.src.after.at-pc{background:var(--okbg);border:1.5px solid var(--ok);border-left:7px solid var(--ok)}
+.code.view,.code.view.at-board,.code.view.at-pc{background:var(--okbg);border:1.5px dashed var(--ok);border-left:7px dashed var(--ok)}
+.code.src.before .lang,.code.src.after .lang,.code.view .lang{font-size:12px;padding:1px 8px;border-radius:999px;top:5px}
+.code.src.before .lang{background:var(--bad);color:var(--card)}.code.src.after .lang{background:var(--ok);color:var(--card)}.code.view .lang{background:var(--card);color:var(--ok);border:1px solid var(--ok)}
+.code.src.before .lang::before{content:"❌ "}.code.src.after .lang::before{content:"✅ "}.code.view .lang::before{content:"👀 "}
+.code.src.before pre{opacity:.92}
+:root[data-theme="dark"] .code.view mark{background:#5a4b12;color:inherit}
+
 </style>
 <header class="top"><div class="row"><a class="brand" href="index.html">온디바이스AI 수강생 실습 가이드</a><div class="dayswitch" role="tablist"><a class="on" href="day1.html">1일차</a><a class="" href="day2.html">2일차</a></div>
 <nav><a href="#d1p1">1교시·설치</a><a href="#d1p2">2교시·실습1</a><a href="#d1p3">3교시·실습2</a><a href="#d1p4">4교시</a><a href="#d1p5">5교시·실습3</a><a href="#d1p6">6교시</a><a href="#hw">과제 안내</a></nav>
